@@ -1,21 +1,17 @@
 # 4 · Bảng Bây giờ / Tiếp theo / Sau này
 
-> Điền theo [Nhiệm vụ 4](../docs/07-nhiem-vu-4-lo-trinh.md). Mỗi tầng 1–2 việc lấy từ [danh sách việc](1-danh-sach-viec.md) và [các mức tự động](2-muc-tu-dong.md).
->
-> - **Bây giờ (0–3 tháng):** cam kết, có ngày giao. Đủ **8/8 dòng**.
-> - **Tiếp theo (3–6 tháng):** định hướng. Có giả thuyết, chỉ số và **ngày ra quyết định**; chưa hứa ngày giao.
-> - **Sau này (6–12 tháng):** khám phá. Ít chi tiết, **không ghi ngày**; ghi điều kiện để xem lại hoặc bỏ.
+Mốc bắt đầu **10/12/2026**, thời hạn lập kế hoạch **12 tháng**. Ba tầng bám theo thứ tự phụ thuộc trong [danh sách việc](1-danh-sach-viec.md).
 
 | Dòng | Bây giờ (0–3 tháng) | Tiếp theo (3–6 tháng) | Sau này (6–12 tháng) |
 |---|---|---|---|
-| 1. Việc chính | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2. Giả thuyết | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3. Chỉ số và ngưỡng | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4. Mức tự động | <!-- Điền: từ mức nào lên mức nào --> | <!-- Điền --> | <!-- Điền --> |
-| 5. Cổng đánh giá | <!-- Điền: chỉ số, ngưỡng, cỡ mẫu --> | <!-- Điền --> | <!-- Điền --> |
-| 6. Điều kiện cần | <!-- Điền: dữ liệu, hạ tầng, tuân thủ, con người --> | <!-- Điền --> | <!-- Điền --> |
-| 7. Căn cứ kinh tế | <!-- Điền: số từ CS9 và biên theo mức ở bảng C --> | <!-- Điền --> | <!-- Điền --> |
-| 8. Điều kiện dừng | <!-- Điền: NẾU [chỉ số] [không đạt/vượt ngưỡng] VÀO [ngày] THÌ [dừng / đổi hướng / lùi mức] --> | <!-- Điền --> | <!-- Điền --> |
+| 1. Việc chính | #1 chuẩn hóa nguồn và xây bộ đề giữ riêng, kèm ký duyệt dữ liệu và diễn tập dừng của #3. #2 thử FAQ có dẫn nguồn tại một chung cư. | #2 mở rộng FAQ đủ nguồn sau cổng Mức 2. #4 đề xuất FAQ từ câu hỏi lặp, BQL duyệt trước khi công bố. | #2 khảo sát điều kiện Mức 3 cho FAQ đã duyệt. #5 khảo sát dịch tiếng Anh nếu có nhu cầu. |
+| 2. Giả thuyết | Cư dân nhận câu trả lời có nguồn hoặc được chuyển đúng BQL sẽ xác nhận giải quyết được đa số FAQ trong 24 giờ. | Mở rộng nguồn đã xác nhận và soạn nháp từ ca lặp sẽ lấp khoảng trống FAQ với số vòng sửa BQL thấp. | Nếu giám sát bắt được ngoại lệ khi tỷ lệ duyệt giảm, có thể mở tự động trong danh mục đã duyệt. Dịch tiếng Anh có thể giúp một nhóm cư dân dùng chung nguồn chính thức. |
+| 3. Chỉ số và ngưỡng | ≥ 90% của 30 chủ đề có nguồn ngày 30. Ngày 90 đạt ≥ 60% đã giải quyết trong 24 giờ trên ≥ 120 lượt đủ điều kiện trong 14 ngày, và ≥ 95% lượt cần chuyển vào đúng luồng trong ≤ 1 phút. | Đạt cổng Mức 2. BQL duyệt ≥ 70% trong 20 chủ đề thiếu nguồn sau tối đa 1 vòng sửa. | Xét Mức 3 sau khi qua cổng NV3. Xét dịch nếu ≥ 10% trên ≥ 200 lượt FAQ trong 4 tuần cần tiếng Anh, rồi kiểm ≥ 95% đúng nghĩa và đúng nguồn trên 100 câu. |
+| 4. Mức tự động | Mức 0 → Mức 1 trong danh mục FAQ ít rủi ro, sau khi được ký cổng. | Mức 1 → Mức 2 nếu đủ bằng chứng. Xuất bản FAQ vẫn do BQL quyết định. | Khảo sát Mức 2 → Mức 3 cho FAQ có căn cứ. |
+| 5. Cổng đánh giá | Hồi quy Portal 9/9, ≥ 97% đúng trên ≥ 500 ca giữ riêng, 0 lỗi nghiêm trọng trên ≥ 500 ca an toàn, ≥ 80% chấm 4–5/5 trên ≥ 50 phản hồi Mức 0. Trưởng sản phẩm và trưởng BQL ký. | ≥ 98% đúng trên ≥ 1.000 ca giữ riêng, 0 lỗi nghiêm trọng trên ≥ 1.000 ca an toàn, ≥ 85% chấm 4–5/5 trên ≥ 100 phản hồi Mức 1. Trưởng sản phẩm, trưởng BQL và phụ trách dữ liệu ký. | Áp dụng tiêu chí Mức 3 trong NV3 khi đủ mẫu độc lập và điều kiện vận hành. |
+| 6. Điều kiện cần | BQL ký nguồn theo chung cư và đủ 4/4 mục #3, diễn tập hạ mức 2/2 lần trong ≤ 15 phút. Có log kết quả/chi phí, thông báo AI và hàng chờ chuyển. Đề xuất 1 kỹ sư bán thời gian, 1 đầu mối BQL và 48 giờ chuyên gia BQL. | Có nhật ký pilot đã lọc dữ liệu cá nhân, cơ chế thu hồi nguồn cũ và người trực hàng chờ. BQL giữ quyền duyệt tri thức. | Có đủ bộ nội quy đã duyệt, log và cảnh báo để giám sát. BQL có giờ kiểm tra ngôn ngữ nếu đánh giá dịch. |
+| 7. Căn cứ kinh tế | Trần ngân sách tăng thêm 12 triệu đồng, cộng thời gian kỹ sư đã phân bổ. Dự toán Mức 0 là 3.300 đồng/lượt (biên 45%), Mức 1 là 1.200 đồng/lượt (biên 80%). Giá trị nội bộ giả định 6.000 đồng/lượt. Dùng chi phí API do P-074 báo để tham chiếu và đo lại theo hóa đơn, số lượt và phút BQL ở pilot. | Mức 2 dự toán 750 đồng/lượt. Chỉ mở rộng khi biên trên giá trị nội bộ ước tính từ số đo pilot đạt ≥ 60% và qua cổng chất lượng. | Chỉ lập đề án khi chi phí đổi mới và thời gian thẩm định có thể bù bằng giá trị đo được ở Mức 2. |
+| 8. Điều kiện dừng | NẾU vào ngày 90 (10/03/2027) có < 120 lượt đủ điều kiện trong cửa sổ 14 ngày hoặc tỷ lệ xác nhận giải quyết trong 24 giờ < 60% THÌ dừng mở rộng, đưa về Mức 0 và điều tra vấn đề nguồn/kênh/nút xác nhận trước khi xin thử lại. Dừng gửi tự động ngay khi có ≥ 1 lỗi nghiêm trọng. | Nếu thiếu mẫu hoặc trượt ngưỡng Mức 2 vào ngày quyết định, giữ Mức 1 nếu cổng này còn đạt. Hoãn mở rộng và tập trung vào nhóm lỗi lớn nhất. | Bỏ thử dịch khi nhu cầu dưới 10% ở cửa sổ đủ mẫu. Giữ Mức 2 nếu giám sát hoặc chất lượng chưa qua cổng Mức 3. |
 
-- Ngày giao của tầng Bây giờ: <!-- Điền: ví dụ "ngày 60", hoặc ngày cụ thể -->
-- Ngày ra quyết định của tầng Tiếp theo: <!-- Điền: ví dụ "ngày 90", hoặc ngày cụ thể -->
+- Ngày giao của tầng Bây giờ: **10/03/2027** giao gói pilot có nguồn, báo cáo, bảng chỉ số và phương án dừng. Phát hành Mức 1 phụ thuộc cổng.
+- Ngày ra quyết định của tầng Tiếp theo: **10/06/2027** quyết định mở Mức 2 và tiếp tục đầu tư vòng FAQ dựa trên số đo, kết quả cổng và khả năng trực của BQL.

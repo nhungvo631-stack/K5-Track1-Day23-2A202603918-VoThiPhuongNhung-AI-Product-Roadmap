@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Võ Thị Phương Nhung 
+- Mã học viên: 2A202603918
+- Lớp: L3B
+- Sản phẩm AI: ResidentGPT_Agent hỗ trợ hỏi đáp nội quy và tiện ích cho cư dân
 
 | Nhiệm vụ | File |
 |---|---|
